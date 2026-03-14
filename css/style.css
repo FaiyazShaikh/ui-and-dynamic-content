@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Amarna:ital,wght@0,100..700;1,100..700&family=Cinzel:wght@400..900&family=El+Messiri:wght@400..700&family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Tenor+Sans&display=swap');
+        :root {
+            --primary-green: #064e3b;
+            --button-green: #008b5c;
+            --main-green: #059669;
+            --light-green: #dff9ec;
+            --white: #ffffff;
+            --black:#000000;
+            --error: #fca5a5;
+            --heading-font: 'Cinzel', cursive;
+            --body-font: 'Amarna', sans-serif;
+        }
+
+        body {
+            font-family: var(--body-font);
+            background-color: var(--light-green);
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Widget Container */
+        .widget {
+            max-width: 45rem;
+            width: 100%;
+            background-color: var(--primary-green);
+            color: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        /* Masthead */
+        .masthead {
+            padding: 3rem 1rem;
+            background-image:linear-gradient(rgba(6, 78, 59, 0.8), rgba(6, 78, 59, 0.8)), 
+                              url('../img/fruit.jpg');
+                              background-size: cover;
+        }
+        
+        .masthead img {
+            width: 125px;
+            margin-bottom: 1rem;
+        }
+
+        .masthead h1 {
+            font-family: var(--heading-font);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        .masthead p {
+            font-weight: 300;
+            margin-top: 1rem;
+        }
+
+        /* Main Content */
+        .content {
+            padding: 2rem;
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        input{
+            width: 80%;
+            padding: 1rem;
+            border: none;
+            outline: none;
+            border-radius: 15px;
+            background-color: var(--light-green);
+            font-weight: 500;
+        }
+        input::placeholder {
+            color: var(--primary-green);
+            font-weight: 500;
+        }
+        
+        button {
+            width: 80%;
+            padding: 0.8rem;
+            border: none;
+            background-color: var(--main-green);
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 10px;
+        }
+
+        button:hover {
+            background-color: var(--button-green);
+        }
+
+        .feedback {
+            color: var(--error);
+            font-size: 0.9rem;
+            height: 1.2rem;
+            margin: 0.5rem 0;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 2rem;
+            text-align: left;
+            max-width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        li {
+            padding: 0.8rem;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            display: flex;
+            align-items: center;
+        }
+
+        li::before {
+            content: '>';
+            margin-right: 15px;
+            color: var(--button-green);
+        }
+
+        /* Footer */
+        footer {
+            padding: 1.5rem;
+            border-top: 1px dotted rgba(255,255,255,0.3);
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        footer a {
+            color: var(--light-green);
+            text-decoration: none;
+            font-weight: bold;
+        }
